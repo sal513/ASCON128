@@ -1,0 +1,588 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/USers/dell/DEsktop/ASCON
+X_3constant_addition_sv_unit
+DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+DXx4 work 10 ascon_pack 0 22 og>QhhoZli7K_bZ37BfCI0
+VZ_Xm4Tf[[hZmPP@Ji[jfg0
+r1
+!s85 0
+31
+!i10b 1
+!s100 YBRPdSFcn=NB?WB4LmIAg2
+IZ_Xm4Tf[[hZmPP@Ji[jfg0
+!i103 1
+S1
+dC:/Users/Dell/Desktop/ASCON
+w1714850321
+8./SRC/RTL/3constant_addition.sv
+F./SRC/RTL/3constant_addition.sv
+L0 5
+OV;L;10.5b;63
+!s108 1714850326.000000
+!s107 ./SRC/RTL/3constant_addition.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/3constant_addition.sv|
+!i113 1
+Z0 o-sv +acc -svinputport=net -work LIB_RTL -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z1 tCvgOpt 0
+n@_3constant_addition_sv_unit
+Xascon_pack
+Z2 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1715779338
+!i10b 1
+!s100 HCbJGi:l6EUW15LEZ1USc0
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IFn@`EzzDFHaWN9GBaeLN53
+VFn@`EzzDFHaWN9GBaeLN53
+S1
+Z4 dC:/Users/salim/Desktop/ASCON6
+w1715757819
+8./SRC/RTL/ascon_pack.sv
+F./SRC/RTL/ascon_pack.sv
+!i122 462
+L0 1 0
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1715779338.000000
+!s107 ./SRC/RTL/ascon_pack.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/ascon_pack.sv|
+!i113 1
+R0
+R1
+Xascon_sbox_sv_unit
+R2
+Z7 DXx4 work 10 ascon_pack 0 22 Fn@`EzzDFHaWN9GBaeLN53
+!s110 1715769218
+V?VZLL>HOhh2]oCJn?8zIG0
+r1
+!s85 0
+!i10b 1
+!s100 98zV_W2I?gI:nm3@QnnP]2
+I?VZLL>HOhh2]oCJn?8zIG0
+!i103 1
+S1
+R4
+Z8 w1715758543
+8./SRC/RTL/ascon_sbox.sv
+F./SRC/RTL/ascon_sbox.sv
+!i122 229
+Z9 L0 8 0
+R5
+31
+!s108 1715769218.000000
+!s107 ./SRC/RTL/ascon_sbox.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/ascon_sbox.sv|
+!i113 1
+R0
+R1
+vconstant_addition
+R2
+R7
+DXx4 work 25 constant_addition_sv_unit 0 22 V:^dW0?nZgTOndTKCbzTG2
+Z10 !s110 1715779339
+Z11 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 d3=BE6hzalIY0Wo==VE6z3
+I8azN;BVnI^gbE>XzFzoR00
+!s105 constant_addition_sv_unit
+S1
+R4
+Z12 w1715759005
+Z13 8./SRC/RTL/constant_addition.sv
+Z14 F./SRC/RTL/constant_addition.sv
+!i122 463
+L0 9 20
+R5
+31
+R6
+Z15 !s107 ./SRC/RTL/constant_addition.sv|
+Z16 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/constant_addition.sv|
+!i113 1
+R0
+R1
+Xconstant_addition_sv_unit
+R2
+R7
+R10
+VV:^dW0?nZgTOndTKCbzTG2
+r1
+!s85 0
+!i10b 1
+!s100 MZ3^0J]YmClH[5?_m5:DH2
+IV:^dW0?nZgTOndTKCbzTG2
+!i103 1
+S1
+R4
+R12
+R13
+R14
+!i122 463
+L0 5 0
+R5
+31
+R6
+R15
+R16
+!i113 1
+R0
+R1
+vdiffusion_layer
+R2
+R7
+DXx4 work 23 diffusion_layer_sv_unit 0 22 <WSF6NoV>zLTEfkljJ::e1
+Z17 !s110 1715779340
+R11
+r1
+!s85 0
+!i10b 1
+!s100 JKF?il_]V<eQQ^9fgehN81
+IZ49K>c9BzX7j;O9hXm:RR3
+!s105 diffusion_layer_sv_unit
+S1
+R4
+Z18 w1715776356
+Z19 8./SRC/RTL/diffusion_layer.sv
+Z20 F./SRC/RTL/diffusion_layer.sv
+!i122 466
+L0 10 18
+R5
+31
+Z21 !s108 1715779340.000000
+Z22 !s107 ./SRC/RTL/diffusion_layer.sv|
+Z23 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/diffusion_layer.sv|
+!i113 1
+R0
+R1
+Xdiffusion_layer_sv_unit
+R2
+R7
+R17
+V<WSF6NoV>zLTEfkljJ::e1
+r1
+!s85 0
+!i10b 1
+!s100 35AIglYYLTm`Y0?YoE`eO2
+I<WSF6NoV>zLTEfkljJ::e1
+!i103 1
+S1
+R4
+R18
+R19
+R20
+!i122 466
+R9
+R5
+31
+R21
+R22
+R23
+!i113 1
+R0
+R1
+vmux_state
+R2
+R7
+Z24 !s110 1715779341
+!i10b 1
+!s100 h;Z4Fk]>>hAJo098ajE3>3
+R3
+IRR12Y0bj2=A?0i;K]6O`92
+R11
+S1
+R4
+w1715259380
+8./SRC/RTL/mux_state.sv
+F./SRC/RTL/mux_state.sv
+!i122 468
+L0 12 11
+R5
+r1
+!s85 0
+31
+Z25 !s108 1715779341.000000
+!s107 ./SRC/RTL/mux_state.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/mux_state.sv|
+!i113 1
+R0
+R1
+vpermutation
+R2
+R7
+DXx4 work 19 permutation_sv_unit 0 22 e<O8T8K;hF55BR18i>F>`2
+Z26 !s110 1715763506
+R11
+r1
+!s85 0
+!i10b 1
+!s100 ?2Sn@`fIG5NGiPdZ]f3GU2
+IASJoo]><k>>k_2dmLPdjQ1
+!s105 permutation_sv_unit
+S1
+R4
+Z27 w1715762611
+Z28 8./SRC/RTL/permutation.sv
+Z29 F./SRC/RTL/permutation.sv
+!i122 155
+L0 7 107
+R5
+31
+Z30 !s108 1715763506.000000
+Z31 !s107 ./SRC/RTL/permutation.sv|
+Z32 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/permutation.sv|
+!i113 1
+R0
+R1
+Xpermutation_sv_unit
+R2
+R7
+R26
+Ve<O8T8K;hF55BR18i>F>`2
+r1
+!s85 0
+!i10b 1
+!s100 WP`MFeL9=Jha7:[RM;=cL3
+Ie<O8T8K;hF55BR18i>F>`2
+!i103 1
+S1
+R4
+R27
+R28
+R29
+!i122 155
+L0 3 0
+R5
+31
+R30
+R31
+R32
+!i113 1
+R0
+R1
+vpermutationxor
+R2
+R7
+DXx4 work 22 permutationxor_sv_unit 0 22 O3;Ig5f<M5jH<=Cf>S7Z_0
+R17
+R11
+r1
+!s85 0
+!i10b 1
+!s100 lIP0Ih9mkN_;bJc>gHX8i0
+IjnXmV5@73kbFTGJ<URl6D3
+!s105 permutationxor_sv_unit
+S1
+R4
+Z33 w1715777196
+Z34 8./SRC/RTL/permutationxor.sv
+Z35 F./SRC/RTL/permutationxor.sv
+!i122 467
+L0 12 107
+R5
+31
+R21
+Z36 !s107 ./SRC/RTL/permutationxor.sv|
+Z37 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/permutationxor.sv|
+!i113 1
+R0
+R1
+Xpermutationxor_sv_unit
+R2
+R7
+R17
+VO3;Ig5f<M5jH<=Cf>S7Z_0
+r1
+!s85 0
+!i10b 1
+!s100 d1[lLAGFX;ef`bY2IAf7>3
+IO3;Ig5f<M5jH<=Cf>S7Z_0
+!i103 1
+S1
+R4
+R33
+R34
+R35
+!i122 467
+R9
+R5
+31
+R21
+R36
+R37
+!i113 1
+R0
+R1
+vregister_w_en
+R2
+R7
+!s110 1715779343
+!i10b 1
+!s100 nH`Z7Hh8KVB?3A_zH58TS1
+R3
+IeHmB5aYkR[O=L>fKE<0`V2
+R11
+S1
+R4
+w1715179927
+8./SRC/RTL/register_w_en.sv
+F./SRC/RTL/register_w_en.sv
+!i122 472
+L0 12 31
+R5
+r1
+!s85 0
+31
+!s108 1715779343.000000
+!s107 ./SRC/RTL/register_w_en.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/register_w_en.sv|
+!i113 1
+R0
+R1
+vsbox
+R2
+R7
+DXx4 work 12 sbox_sv_unit 0 22 j8VThKIWnf9fXR:3oLiZA1
+R10
+R11
+r1
+!s85 0
+!i10b 1
+!s100 XcQT?43@gSQZEnG9mF2So3
+ITB=nP1SnVT=7?G3MazXj02
+!s105 sbox_sv_unit
+S1
+R4
+R8
+Z38 8./SRC/RTL/sbox.sv
+Z39 F./SRC/RTL/sbox.sv
+!i122 464
+L0 10 47
+R5
+31
+Z40 !s108 1715779339.000000
+Z41 !s107 ./SRC/RTL/sbox.sv|
+Z42 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/sbox.sv|
+!i113 1
+R0
+R1
+vsbox_layer
+R2
+R7
+DXx4 work 18 sbox_layer_sv_unit 0 22 h_PdTP:X1;?<4mfJlZ]`c2
+R17
+R11
+r1
+!s85 0
+!i10b 1
+!s100 hX3>UmN4N@[MK;OKASMI@2
+Im@C21TAdFEcI_d1lSg85m1
+!s105 sbox_layer_sv_unit
+S1
+R4
+Z43 w1715775170
+Z44 8./SRC/RTL/sbox_layer.sv
+Z45 F./SRC/RTL/sbox_layer.sv
+!i122 465
+Z46 L0 12 23
+R5
+31
+R40
+Z47 !s107 ./SRC/RTL/sbox_layer.sv|
+Z48 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/sbox_layer.sv|
+!i113 1
+R0
+R1
+Xsbox_layer_sv_unit
+R2
+R7
+R17
+Vh_PdTP:X1;?<4mfJlZ]`c2
+r1
+!s85 0
+!i10b 1
+!s100 YQ2nOVAaAIeWADJJaQU012
+Ih_PdTP:X1;?<4mfJlZ]`c2
+!i103 1
+S1
+R4
+R43
+R44
+R45
+!i122 465
+R9
+R5
+31
+R40
+R47
+R48
+!i113 1
+R0
+R1
+Xsbox_sv_unit
+R2
+R7
+R10
+Vj8VThKIWnf9fXR:3oLiZA1
+r1
+!s85 0
+!i10b 1
+!s100 1aTnX4Dca4Um[HF`dAKhR2
+Ij8VThKIWnf9fXR:3oLiZA1
+!i103 1
+S1
+R4
+R8
+R38
+R39
+!i122 464
+R9
+R5
+31
+R40
+R41
+R42
+!i113 1
+R0
+R1
+vstate_register_w_en
+R2
+R7
+Z49 !s110 1715779342
+!i10b 1
+!s100 SHg``5f@a75]lV]VMZ@:10
+R3
+IQQ=^Ibn;4PKAaP`@[T5af0
+R11
+S1
+R4
+w1713535533
+8./SRC/RTL/state_register_w_en.sv
+F./SRC/RTL/state_register_w_en.sv
+!i122 471
+L0 12 28
+R5
+r1
+!s85 0
+31
+Z50 !s108 1715779342.000000
+!s107 ./SRC/RTL/state_register_w_en.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/state_register_w_en.sv|
+!i113 1
+R0
+R1
+vsubstitution_layer
+R2
+R7
+DXx4 work 26 substitution_layer_sv_unit 0 22 =Tg=zjiO]DbTH=HeeZZM^1
+!s110 1715775071
+R11
+r1
+!s85 0
+!i10b 1
+!s100 S^1hQAI7;Tz]6[7JMe^BF2
+I@5aYQO4LaIk=Ze8X4P^[Z3
+!s105 substitution_layer_sv_unit
+S1
+R4
+w1715775064
+Z51 8./SRC/RTL/substitution_layer.sv
+Z52 F./SRC/RTL/substitution_layer.sv
+!i122 308
+R46
+R5
+31
+!s108 1715775071.000000
+Z53 !s107 ./SRC/RTL/substitution_layer.sv|
+Z54 !s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/substitution_layer.sv|
+!i113 1
+R0
+R1
+Xsubstitution_layer_sv_unit
+R2
+R7
+!s110 1715775200
+V=Tg=zjiO]DbTH=HeeZZM^1
+r1
+!s85 0
+!i10b 1
+!s100 Kz@>aeAzko:PS<<P8`M7:1
+I=Tg=zjiO]DbTH=HeeZZM^1
+!i103 1
+S1
+R4
+R43
+R51
+R52
+!i122 319
+R9
+R5
+31
+!s108 1715775200.000000
+R53
+R54
+!i113 1
+R0
+R1
+vxor_begin_perm
+R2
+R7
+R24
+!i10b 1
+!s100 z=Mcdc8idV4jWGX>L6]Mb1
+R3
+In>b9VfXKmY>QjhXFTeVIN0
+R11
+S1
+R4
+w1715259606
+8./SRC/RTL/xor_begin_perm.sv
+F./SRC/RTL/xor_begin_perm.sv
+!i122 469
+Z55 L0 12 30
+R5
+r1
+!s85 0
+31
+R25
+!s107 ./SRC/RTL/xor_begin_perm.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/xor_begin_perm.sv|
+!i113 1
+R0
+R1
+vxor_end_perm
+R2
+R7
+R49
+!i10b 1
+!s100 3hg<gQ=IFVE>m22CHGW>R1
+R3
+I=cgUO]LU6NGH?Cb7n8MHT1
+R11
+S1
+R4
+w1715259636
+8./SRC/RTL/xor_end_perm.sv
+F./SRC/RTL/xor_end_perm.sv
+!i122 470
+R55
+R5
+r1
+!s85 0
+31
+R50
+!s107 ./SRC/RTL/xor_end_perm.sv|
+!s90 -reportprogress|300|-sv|+acc|-svinputport=net|-work|LIB_RTL|./SRC/RTL/xor_end_perm.sv|
+!i113 1
+R0
+R1
